@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - RENEW by PVA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+            background-color: #000;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #7C3AED;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #7C3AED;
+        }
+
+        .app-name {
+            font-size: 1.2em;
+            color: #b0a3cc;
+            margin-bottom: 20px;
+        }
+
+        .effective-date {
+            font-size: 0.95em;
+            color: #888;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.6em;
+            color: #7C3AED;
+            margin-bottom: 15px;
+            padding-top: 20px;
+        }
+
+        h3 {
+            font-size: 1.2em;
+            color: #b0a3cc;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #e0e0e0;
+        }
+
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #e0e0e0;
+        }
+
+        strong {
+            color: #7C3AED;
+        }
+
+        .contact-box {
+            background-color: #1a1a1a;
+            border-left: 4px solid #7C3AED;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+
+        .contact-box p {
+            margin: 0;
+        }
+
+        .highlight {
+            background-color: rgba(124, 58, 237, 0.1);
+            padding: 20px;
+            border-radius: 4px;
+            margin: 20px 0;
+            border: 1px solid #7C3AED;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 2px solid #7C3AED;
+            text-align: center;
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px 15px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.4em;
+            }
+
+            h3 {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy</h1>
+            <div class="app-name">RENEW by PVA</div>
+            <p class="effective-date">Effective Date: April 2026</p>
+        </header>
+
+        <section>
+            <h2>Introduction</h2>
+            <p>Welcome to RENEW by PVA ("the App"), developed by <strong>PVA (Person Vehicle Assignment)</strong>. We are committed to protecting your privacy and ensuring you have a positive experience on our App. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.</p>
+            <p>Please read this Privacy Policy carefully. If you do not agree with our policies and practices, please do not use our App.</p>
+        </section>
+
+        <section>
+            <h2>1. Information We Collect</h2>
+
+            <h3>Microphone Access</h3>
+            <p>The App uses your device's microphone <strong>solely for real-time voice detection</strong> to identify when you are speaking or silent during scripture meditation sessions. All audio processing occurs entirely on your device. We <strong>do not record, store, or transmit any audio data</strong>.</p>
+
+            <h3>Authentication Information</h3>
+            <p>To create and maintain your account, you may sign in using:</p>
+            <ul>
+                <li>Google Sign-In</li>
+                <li>Apple Sign-In</li>
+                <li>Email and Password (via Firebase Authentication)</li>
+            </ul>
+            <p>We store only the minimum information necessary: your display name, email address, and unique user identifier. We do not request or store passwords directly—authentication is managed securely by Firebase Authentication.</p>
+
+            <h3>Session and Usage Data</h3>
+            <p>We store the following information in Firebase Firestore to personalize your experience:</p>
+            <ul>
+                <li><strong>Session history</strong>: Date and time of meditation sessions, session duration, scripture passage reference, and neuron count</li>
+                <li><strong>Streak data</strong>: Your meditation streak information to track consistency</li>
+                <li><strong>Neural network state</strong>: Per-passage state data to support the App's neural network features</li>
+            </ul>
+            <p>We <strong>do not store message content, audio recordings, or any personal messages</strong> you create within the App.</p>
+
+            <h3>Offline Data</h3>
+            <p>The App uses AsyncStorage for local, on-device backup of session data only. This data remains entirely on your device and is never transmitted to our servers.</p>
+        </section>
+
+        <section>
+            <h2>2. Crash Reporting and Diagnostics</h2>
+            <p>We use <strong>Firebase Crashlytics</strong> to collect anonymous crash reports and app stability data. This helps us identify and fix bugs to improve your experience. Crash reports <strong>do not include personal data</strong> and are used solely for technical diagnostics.</p>
+        </section>
+
+        <section>
+            <h2>3. What We Do Not Do</h2>
+            <div class="highlight">
+                <ul>
+                    <li><strong>No Advertising:</strong> The App contains no ads or sponsored content.</li>
+                    <li><strong>No Data Sales:</strong> We do not sell, rent, or share your personal information with third parties for commercial purposes.</li>
+                    <li><strong>No Extended Analytics:</strong> We do not use analytics tools beyond Firebase Crashlytics for crash reporting.</li>
+                    <li><strong>No Audio Recording:</strong> Your voice is never recorded, stored, or transmitted.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>4. Data Storage and Security</h2>
+            <p>Your data is stored securely in <strong>Firebase Firestore</strong>, which encrypts data in transit and at rest. We implement industry-standard security measures to protect your information from unauthorized access, alteration, or disclosure.</p>
+            <p>However, no method of internet transmission or electronic storage is completely secure. While we strive to protect your information, we cannot guarantee absolute security.</p>
+        </section>
+
+        <section>
+            <h2>5. Children's Privacy</h2>
+            <p>RENEW by PVA is <strong>not directed to children under the age of 13</strong>. We do not knowingly collect personal information from children under 13. If we become aware that a child under 13 has provided us with personal information, we will take steps to delete such information promptly.</p>
+        </section>
+
+        <section>
+            <h2>6. Your Rights and Account Deletion</h2>
+            <p>You have the right to access, review, and delete your account and all associated data at any time. To delete your account and personal information, please contact us at the email address below.</p>
+            <div class="contact-box">
+                <strong>Email:</strong> eanieakwetey.eaa@gmail.com
+            </div>
+            <p>Upon receiving your deletion request, we will remove all your personal data from our systems within 30 days, except where we are required to retain it by law.</p>
+        </section>
+
+        <section>
+            <h2>7. Third-Party Services</h2>
+            <p>The App uses the following third-party services:</p>
+            <ul>
+                <li><strong>Firebase Authentication:</strong> For secure user authentication</li>
+                <li><strong>Firebase Firestore:</strong> For data storage</li>
+                <li><strong>Firebase Crashlytics:</strong> For crash reporting and app stability</li>
+            </ul>
+            <p>These services have their own privacy policies. We encourage you to review their policies for more information on how they handle data.</p>
+        </section>
+
+        <section>
+            <h2>8. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time to reflect changes in our practices, technology, legal requirements, or other factors. We will notify you of material changes by updating the "Effective Date" at the top of this policy. Your continued use of the App following the posting of revised Privacy Policy means you accept and agree to the changes.</p>
+        </section>
+
+        <section>
+            <h2>9. Contact Us</h2>
+            <p>If you have questions, concerns, or requests regarding this Privacy Policy or our privacy practices, please contact us:</p>
+            <div class="contact-box">
+                <p><strong>App Developer:</strong> PVA (Person Vehicle Assignment)</p>
+                <p><strong>Email:</strong> eanieakwetey.eaa@gmail.com</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>RENEW by PVA | Privacy Policy | Effective April 2026</p>
+            <p>Developed by PVA (Person Vehicle Assignment)</p>
+        </footer>
+    </div>
+</body>
+</html>
